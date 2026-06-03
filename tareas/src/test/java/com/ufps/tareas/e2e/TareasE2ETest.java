@@ -23,7 +23,7 @@ class TareasE2ETest {
         opts.addArguments("--headless", "--no-sandbox",
                 "--disable-dev-shm-usage");
         driver = new ChromeDriver(opts);
-        driver.get("http://localhost:8080/tareas");
+        driver.get("http://localhost:8081/tareas");
         tareasPage = new TareasPage(driver);
     }
 
